@@ -158,7 +158,7 @@
     "vite-plugin-dts": "^4.5.0",
     "vite-plugin-eslint": "^1.8.1",
     "vite-tsconfig-paths": "^5.1.4",
-    "vitest": "^3.0.6"
+    "vitest": "^3.2.6"
   },
   "engines": {
     "pnpm": "8"
